@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "sans-serif";
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.calculator {
+    background-color: #1f1f1f;
+    border-radius: 10px;
+    padding: 1.5rem;
+    width: 100%;
+    max-width: 800px;
+    color: white;
+}
+
+.display {
+    border: 1px solid #dadce0;
+    border-radius: 6px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    text-align: right;
+    font-size: 1.8rem;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    word-break: break-all;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 2fr 1.3fr;
+    gap: 1rem;
+}
+
+.scientific {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.4rem;
+}
+
+.two-btn {
+    display: flex;
+    grid-column: span 2;
+    background-color: #242832;
+    border-radius: 40px;
+    overflow: hidden;
+}
+
+.two-btn .btn-join {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    background: none;
+    color: white;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.2s;
+}
+
+.two-btn .btn-join:first-child {
+    border-right: 1px solid white;
+}
+
+.two-btn .btn-join.active {
+    background-color: #242832;
+    color: white;
+}
+
+.two-btn .btn-join:hover {
+    background-color: white;
+    color: black;
+}
+
+.ilmiah {
+    background-color: #3C4043;
+    color: white;
+    font-size: 1rem;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.5rem;
+}
+
+.btn {
+    background-color: #242832;
+    color: white;
+    border: 1px solid #242832;
+    border-radius: 40px;
+    padding: 10px;
+    font-size: 1.3rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn:hover {
+    background-color: #e8eaed;
+    color: black;
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
+.operator {
+    background-color: #242832;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .scientific {
+        order: 2;
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .buttons {
+        order: 1;
+    }
+
+    .angle-toggle {
+        grid-column: span 4;
+    }
+}
